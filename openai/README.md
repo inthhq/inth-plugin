@@ -13,11 +13,11 @@ The rest of this repository is the package for Grok, Grok Bot, Cursor, and other
 
 ## Build the upload
 
-The ZIP must have `plugin.json` and `mcp.json` at its root, so build it from inside this folder:
+Before the first review, add the walkthrough video to `extensions["com.openai"].review.demo_recording_url` in `plugin.json`. OpenAI requires it for MCP review. Reviewer credentials go in the dashboard's Review details form, never in this package.
+
+Then build the ZIP. It must have `plugin.json` and `mcp.json` at its root, so build it from inside this folder, and rebuild it after any change to `plugin.json`:
 
 ```bash
 cd openai
 python3 -m zipfile -c ../inth-openai-plugin.zip plugin.json mcp.json skills assets
 ```
-
-Before the first review, add the walkthrough video to `extensions["com.openai"].review.demo_recording_url` in `plugin.json`. OpenAI requires it for MCP review. Reviewer credentials go in the dashboard's Review details form, never in this package.

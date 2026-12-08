@@ -31,6 +31,6 @@ Inth provides two MCP guide resources under `inth://guides/*`:
 ## 4. Confirm before writes and credit-spending actions
 
 - Ask the user to confirm before publishing consent policy changes (`publish_project_consent_policies`), changing Inbox statuses (`update_inbox_item`), recording vendor decisions (`decide_project_vendor`), or starting a scan (`start_website_scan`) that spends organization credits.
-- Generate a fresh UUID v4 `requestId` for `start_website_scan` so retries stay idempotent.
+- Generate one UUID v4 `requestId` for each `start_website_scan` call and reuse it for every retry of that call. Use a new ID only to start a separate scan, which spends credits again.
 - Pass `dryRun: true` on `upsert_project_consent_policy` to preview warnings first. If a change returns `status: "confirmation_required"`, show `looseningSummary` and get explicit approval before retrying with `confirmDigest`.
 - Billing writes, webhooks, MFA step-up actions, and API key creation are not available on this endpoint. Use the Inth Dashboard at `https://inth.com` for those operations.
