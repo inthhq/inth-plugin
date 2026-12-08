@@ -4,21 +4,21 @@ Connect Grok, Grok Bot, Cursor, and other MCP clients to your [Inth](https://int
 
 ## What this plugin includes
 
-- **Remote MCP server**: connects to `https://mcp.inth.com/core`, the compact 34-tool core compliance catalog. It covers organizations, projects, Consent configuration and policies, Website Audit, Code Audit, Inbox triage, detected vendors, billing summary, and integration status. Billing purchases, payment method edits, webhook configuration, MFA step-up actions, and API key secret tools are excluded.
+- **Remote MCP server**: connects to `https://mcp.inth.com`, which serves the 34-tool `core` compliance catalog by default. It covers organizations, projects, Consent configuration and policies, Website Audit, Code Audit, Inbox triage, detected vendors, billing summary, and integration status. Billing purchases, payment method edits, webhook configuration, MFA step-up actions, and API key secret tools are excluded by default.
 - **Onboarding skill (`skills/get-started/SKILL.md`)**: guides agents to resolve organization and project IDs first, read `inth://guides/*` resources before policy edits or audits, read summaries before large raw payloads, and confirm with you before writes or credit-spending scans.
 
 ## Endpoints
 
 This plugin communicates only with two first-party HTTPS origins operated by Consent Management Inc:
 
-- MCP server: `https://mcp.inth.com/core` (Streamable HTTP)
+- MCP server: `https://mcp.inth.com` (Streamable HTTP)
 - OAuth 2.0 endpoints: `https://inth.com/api/auth/*`
   - Authorization: `https://inth.com/api/auth/oauth2/authorize`
   - Token: `https://inth.com/api/auth/oauth2/token`
   - Dynamic client registration: `https://inth.com/api/auth/oauth2/register`
-  - Protected resource metadata: `https://mcp.inth.com/.well-known/oauth-protected-resource/core`
+  - Protected resource metadata: `https://mcp.inth.com/.well-known/oauth-protected-resource`
 
-Need the full tool catalog or custom toolset filtering? See the [Inth MCP documentation](https://inth.com/docs/mcp).
+`https://mcp.inth.com` serves the 34-tool `core` compliance catalog by default. Clients that support custom headers can pass `X-Inth-MCP-Toolsets` (such as `all` or `core,billing`) or `X-Inth-MCP-Omit-Tools` to change which tools are exposed. See the [Inth MCP documentation](https://inth.com/docs/mcp) for details.
 
 ## Authentication and scopes
 
@@ -41,7 +41,7 @@ Install this plugin from your client's marketplace or add the remote MCP server 
   "mcpServers": {
     "inth": {
       "type": "http",
-      "url": "https://mcp.inth.com/core"
+      "url": "https://mcp.inth.com"
     }
   }
 }

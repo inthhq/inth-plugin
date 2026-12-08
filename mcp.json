@@ -3,7 +3,7 @@
   "mcpServers": {
     "inth": {
       "type": "streamable-http",
-      "url": "https://mcp.inth.com/core"
+      "url": "https://mcp.inth.com"
     }
   }
 }

@@ -2,7 +2,7 @@
   "mcpServers": {
     "inth": {
       "type": "http",
-      "url": "https://mcp.inth.com/core"
+      "url": "https://mcp.inth.com"
     }
   }
 }
