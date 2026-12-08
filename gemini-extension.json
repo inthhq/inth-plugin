@@ -1,7 +1,7 @@
 {
   "name": "inth",
-  "version": "1.0.0",
-  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "version": "1.0.1",
+  "description": "Inth is a consent management platform (CMP) for GDPR and CCPA. Check your cookie banner, find trackers that fire before consent, and approve vendors.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "inth": {

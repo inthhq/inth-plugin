@@ -2,7 +2,7 @@
   "name": "inth",
   "displayName": "Inth",
   "version": "1.0.0",
-  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "description": "Inth is a consent management platform (CMP) for GDPR and CCPA. Check your cookie banner, find trackers that fire before consent, and approve vendors.",
   "author": {
     "name": "Consent Management Inc",
     "email": "support@inth.com",
@@ -15,7 +15,13 @@
     "inth",
     "c15t",
     "inth mcp",
-    "inth consent"
+    "inth consent",
+    "cmp",
+    "gdpr",
+    "ccpa",
+    "cookie banner",
+    "cookie consent",
+    "consent management platform"
   ],
   "logo": "./assets/logo.png",
   "mcpServers": "./.mcp.json",

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "inth",
   "version": "1.0.0",
-  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "description": "Inth is a consent management platform (CMP) for GDPR and CCPA. Check your cookie banner, find trackers that fire before consent, and approve vendors.",
   "author": {
     "name": "Consent Management Inc",
     "email": "support@inth.com",
@@ -15,14 +15,20 @@
     "inth",
     "inth consent",
     "inth website audit",
-    "inth code audit"
+    "inth code audit",
+    "cmp",
+    "gdpr",
+    "ccpa",
+    "cookie banner",
+    "cookie consent",
+    "consent management platform"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Inth",
-        "shortDescription": "Cookie consent and site audits",
-        "longDescription": "Inth runs your site's cookie consent banner and checks your site for privacy problems. Connect your Inth account to:\n- See consent banner results: how many visitors saw the banner and how many saved a consent choice, per project.\n- Find tracking scripts and cookies that load before a visitor consents, such as a Meta Pixel that fires early.\n- See which third-party vendors run on your site, where each one loads, and approve or ignore new ones.\n- Read and edit your consent policies, then publish them.\n- Read Website Audit scans: the cookies, scripts and pages each scan found. Start a new scan when you need one.\n- Work through your Inbox of consent and privacy issues and mark them resolved.\n- Read Code Audit scans of a GitHub repository and their findings.\n- Check your plan and credit balance.\n\nSign in with your Inth account. Each tool asks only for the access it needs, and write actions need an admin or owner role. Starting a Website Audit spends organization credits. Inth cannot change billing, manage members or create API keys from ChatGPT.",
+        "shortDescription": "GDPR cookie banner and CMP",
+        "longDescription": "Inth is a consent management platform (CMP) for GDPR and CCPA: it runs your site's cookie banner and checks your site for privacy problems. Connect your Inth account to:\n- See consent banner results: how many visitors saw the banner and how many saved a consent choice, per project.\n- Find tracking scripts and cookies that load before a visitor consents, such as a Meta Pixel that fires early.\n- See which third-party vendors run on your site, where each one loads, and approve or ignore new ones.\n- Read and edit your consent policies, then publish them.\n- Read Website Audit scans: the cookies, scripts and pages each scan found. Start a new scan when you need one.\n- Work through your Inbox of consent and privacy issues and mark them resolved.\n- Read Code Audit scans of a GitHub repository and their findings.\n- Check your plan and credit balance.\n\nSign in with your Inth account. Each tool asks only for the access it needs, and write actions need an admin or owner role. Starting a Website Audit spends organization credits. Inth cannot change billing, manage members or create API keys from ChatGPT.",
         "developerName": "Consent Management Inc",
         "category": "Developer Tools",
         "capabilities": [
