@@ -1,6 +1,6 @@
 # Inth plugin
 
-Connect Grok, Grok Bot, Cursor, and other MCP clients to your [Inth](https://inth.com) account to manage consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.
+[Inth](https://inth.com) is a consent management platform (CMP) for GDPR and CCPA: a cookie banner on your site, plus checks for trackers that fire before consent. Connect Grok, Grok Bot, Cursor, Gemini CLI, and other MCP clients to your Inth account to check cookie banner results, manage consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.
 
 ## Install
 
