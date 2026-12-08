@@ -23,6 +23,8 @@ For Gemini CLI, install the extension from this repository:
 gemini extensions install https://github.com/inthhq/inth-plugin
 ```
 
+Gemini CLI signs you in through your browser when it first connects. If the Inth tools don't appear, run `/mcp auth inth` in Gemini CLI to sign in.
+
 The server is also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.inth/inth`.
 
 On first use, your client opens `https://inth.com` in your browser so you can sign in and approve OAuth scopes. No API keys or secrets are stored in this plugin.

@@ -5,7 +5,10 @@
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "inth": {
-      "httpUrl": "https://mcp.inth.com"
+      "httpUrl": "https://mcp.inth.com",
+      "oauth": {
+        "enabled": true
+      }
     }
   }
 }
