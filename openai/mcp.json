@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "inth": {
+      "type": "streamable-http",
+      "url": "https://mcp.inth.com/chatgpt",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://inth.com/api/auth/oauth2/authorize",
+            "tokenUrl": "https://inth.com/api/auth/oauth2/token",
+            "registrationUrl": "https://inth.com/api/auth/oauth2/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
