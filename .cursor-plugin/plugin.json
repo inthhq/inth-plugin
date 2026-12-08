@@ -1,0 +1,23 @@
+{
+  "name": "inth",
+  "displayName": "Inth",
+  "version": "1.0.0",
+  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "author": {
+    "name": "Consent Management Inc",
+    "email": "support@inth.com",
+    "url": "https://inth.com"
+  },
+  "homepage": "https://inth.com/docs/mcp",
+  "repository": "https://github.com/inthhq/inth-plugin",
+  "license": "MIT",
+  "keywords": [
+    "inth",
+    "c15t",
+    "inth mcp",
+    "inth consent"
+  ],
+  "logo": "./assets/logo.png",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
