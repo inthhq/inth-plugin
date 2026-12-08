@@ -1,0 +1,14 @@
+{
+  "name": "inth",
+  "version": "1.0.0",
+  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "inth": {
+      "httpUrl": "https://mcp.inth.com",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
