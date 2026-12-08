@@ -17,6 +17,14 @@ Install from your client's marketplace, or add the remote MCP server directly:
 }
 ```
 
+For Gemini CLI, install the extension from this repository:
+
+```bash
+gemini extensions install https://github.com/inthhq/inth-plugin
+```
+
+The server is also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.inth/inth`.
+
 On first use, your client opens `https://inth.com` in your browser so you can sign in and approve OAuth scopes. No API keys or secrets are stored in this plugin.
 
 ## Verify
@@ -30,6 +38,7 @@ Your agent runs `list_organizations` and `list_projects` and returns your organi
 ## What is included
 
 - **Remote MCP server (`https://mcp.inth.com`)**: Serves the 37-tool `core` compliance catalog by default (organizations, projects, Consent, Website Audit, Code Audit, Inbox, vendors, billing summary, and integration status). Billing writes, payment-method edits, webhooks, MFA step-up actions, and API key secret tools stay out of the default catalog. Clients that send custom HTTP headers can pass `X-Inth-MCP-Toolsets` (`all` or specific toolsets) or `X-Inth-MCP-Omit-Tools` to customize the catalog.
+- **Registry and Gemini CLI manifests**: `server.json` describes the server for the official MCP Registry. `gemini-extension.json` and `GEMINI.md` make this repository a Gemini CLI extension; `GEMINI.md` carries the same guidance as the onboarding skill.
 - **Onboarding skill (`skills/get-started/SKILL.md`)**: Directs agents to resolve IDs first, read `inth://guides/*` before policy edits or audits, read summaries before large raw payloads, and ask before writes or credit-spending scans.
 
 ## Network endpoints and OAuth scopes
