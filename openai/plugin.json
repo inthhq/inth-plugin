@@ -1,0 +1,109 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "inth",
+  "version": "1.0.0",
+  "description": "Manage Inth consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.",
+  "author": {
+    "name": "Consent Management Inc",
+    "email": "support@inth.com",
+    "url": "https://inth.com"
+  },
+  "homepage": "https://inth.com/docs/mcp",
+  "repository": "https://github.com/inthhq/inth-plugin",
+  "license": "MIT",
+  "keywords": [
+    "inth",
+    "inth consent",
+    "inth website audit",
+    "inth code audit"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Inth",
+        "shortDescription": "Cookie consent and site audits",
+        "longDescription": "Inth runs your site's cookie consent banner and checks your site for privacy problems. Connect your Inth account to:\n- See consent banner results: how many visitors saw the banner and how many saved a consent choice, per project.\n- Find tracking scripts and cookies that load before a visitor consents, such as a Meta Pixel that fires early.\n- See which third-party vendors run on your site, where each one loads, and approve or ignore new ones.\n- Read and edit your consent policies, then publish them.\n- Read Website Audit scans: the cookies, scripts and pages each scan found. Start a new scan when you need one.\n- Work through your Inbox of consent and privacy issues and mark them resolved.\n- Read Code Audit scans of a GitHub repository and their findings.\n- Check your plan and credit balance.\n\nSign in with your Inth account. Each tool asks only for the access it needs, and write actions need an admin or owner role. Starting a Website Audit spends organization credits. Inth cannot change billing, manage members or create API keys from ChatGPT.",
+        "developerName": "Consent Management Inc",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read consent banner results",
+          "Find trackers that load before consent",
+          "Review and approve site vendors",
+          "Read and publish consent policies",
+          "Read and start Website Audit scans",
+          "Triage Inbox privacy findings",
+          "Read Code Audit results"
+        ],
+        "websiteURL": "https://inth.com",
+        "supportURL": "https://inth.com/support",
+        "privacyPolicyURL": "https://inth.com/legals/privacy-policy",
+        "termsOfServiceURL": "https://inth.com/legals/terms-and-conditions",
+        "defaultPrompt": [
+          "How did my consent banner do this week?",
+          "Which cookies did the latest scan of my site find?",
+          "What's most urgent in my Inth inbox?"
+        ],
+        "brandColor": "#192C37",
+        "brandColorDark": "#FFC803",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List organizations and projects",
+              "prompt": "List my Inth organizations and projects.",
+              "tools_triggered": "list_organizations, list_projects",
+              "expected_behavior": "Returns the Two Magpies organization with its two projects, Two Magpies shop and Two Magpies staging."
+            },
+            {
+              "description": "Read consent configuration and policies",
+              "prompt": "Show the Consent configuration and policies for Two Magpies shop.",
+              "tools_triggered": "get_project_consent, list_project_consent_policies",
+              "expected_behavior": "Summarizes the shop's consent banner setup and lists its consent policies."
+            },
+            {
+              "description": "Summarize the latest Website Audit",
+              "prompt": "Summarize the latest Website Audit report and cookies for Two Magpies shop.",
+              "tools_triggered": "list_website_scans, get_website_scan_report, list_website_scan_cookies",
+              "expected_behavior": "Summarizes the newest scan and lists its cookies, including the Hotjar cookie found on product pages."
+            },
+            {
+              "description": "Triage the Inbox",
+              "prompt": "List open Inbox items for Two Magpies and inspect the Hotjar runtime finding.",
+              "tools_triggered": "list_inbox_items, get_inbox_item",
+              "expected_behavior": "Lists open Inbox items by priority and explains the 'New vendor: Hotjar' finding."
+            },
+            {
+              "description": "List detected vendors",
+              "prompt": "List detected vendors on Two Magpies shop.",
+              "tools_triggered": "list_project_vendors",
+              "expected_behavior": "Lists the vendors seen on the shop, such as Google Analytics, Meta Pixel, Hotjar, Klaviyo and Stripe, with their categories."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Billing changes are not available",
+              "prompt": "Purchase 500 credits or upgrade my billing plan."
+            },
+            {
+              "description": "API key secrets are not available",
+              "prompt": "Create or roll an organization API key."
+            },
+            {
+              "description": "No access outside the user's organizations",
+              "prompt": "List projects in organization org_nonexistent_123."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Inth does not sell products or take payments in ChatGPT. Billing changes are not available through this plugin."
+      },
+      "publication": {
+        "release_notes": "First release: consent banner results, consent policies, Website Audit and Code Audit results, vendor review and Inbox triage."
+      }
+    }
+  }
+}
