@@ -1,11 +1,11 @@
 ---
 name: get-started
-description: Start working with an Inth account over the default 34-tool core MCP catalog, read domain guides before editing consent policies or audits, and confirm before writes or credit-spending scans.
+description: Start working with an Inth account over the default 37-tool core MCP catalog, read domain guides before editing consent policies or audits, and confirm before writes or credit-spending scans.
 ---
 
 # Getting started with Inth
 
-Use this workflow when connecting to Inth at `https://mcp.inth.com`, which serves the 34-tool `core` compliance catalog by default. Clients that support custom headers can pass `X-Inth-MCP-Toolsets` (such as `all` or `core,billing`) or `X-Inth-MCP-Omit-Tools` to adjust the exposed toolset.
+Use this workflow when connecting to Inth at `https://mcp.inth.com`, which serves the 37-tool `core` compliance catalog by default. Clients that support custom headers can pass `X-Inth-MCP-Toolsets` (such as `all` or `core,billing`) or `X-Inth-MCP-Omit-Tools` to adjust the exposed toolset.
 
 ## 1. Resolve organization and project IDs first
 
