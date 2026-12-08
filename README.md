@@ -1,5 +1,7 @@
 # Inth plugin
 
+[![Inth MCP connector](https://glama.ai/mcp/connectors/com.inth/inth/badges/score.svg)](https://glama.ai/mcp/connectors/com.inth/inth)
+
 Connect Grok, Grok Bot, Cursor, and other MCP clients to your [Inth](https://inth.com) account to manage consent policies, review Website and Code Audit reports, approve detected vendors, and triage Inbox findings.
 
 ## Install
