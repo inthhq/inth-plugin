@@ -11,6 +11,7 @@
             "authorizationUrl": "https://inth.com/api/auth/oauth2/authorize",
             "tokenUrl": "https://inth.com/api/auth/oauth2/token",
             "registrationUrl": "https://inth.com/api/auth/oauth2/register",
+            "resource": "https://mcp.inth.com/chatgpt",
             "client": {
               "mode": "dcr"
             },
