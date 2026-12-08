@@ -16,6 +16,8 @@
               "mode": "dcr"
             },
             "defaultScopes": [
+              "openid",
+              "offline_access",
               "mcp:tools",
               "organizations.read",
               "organizations.write",
